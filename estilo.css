@@ -26,5 +26,5 @@ h1 span{display:block}
 .contatos{display:flex;flex-wrap:wrap;justify-content:center;gap:0 32px;margin-top:20px;padding:0 24px;font-size:16px}
 .contatos a{padding:10px 0;color:var(--claro);text-decoration:underline;text-decoration-color:var(--linha);text-underline-offset:5px;transition:text-decoration-color .2s}
 .contatos a:hover{text-decoration-color:var(--verde)}
-@media(max-width:480px){.acoes{width:100%;flex-direction:column}}
+@media(max-width:480px){.acoes{width:100%;display:grid;grid-template-columns:1fr 1fr}.acoes a{padding:13px 8px}.acoes .principal{grid-column:1/-1}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
