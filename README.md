@@ -1,7 +1,7 @@
-# Cartão de visitas
+# fabiorsjunior.com.br
 
-Página de [fabiorsjunior.com.br](https://fabiorsjunior.com.br/): um cartão de metal em WebGL2, sem bibliotecas, que gira com o dedo ou o mouse.
+Página de apresentação em [fabiorsjunior.com.br](https://fabiorsjunior.com.br/). A onda de pontos é uma rede neural pequena treinando de verdade no navegador, sem bibliotecas: à esquerda, os dados com ruído; à direita, o que ela aprendeu.
 
-Para ver no computador, abra `index.html`. Os contatos ficam em `index.html` e `fabio-romero.vcf`; a luz, a forma e o movimento, em `cartao.js`.
+Para ver no computador, abra `index.html`. Textos e links ficam em `index.html`; a rede e o desenho, em `onda.js`.
 
 Fonte: [Inter](https://rsms.me/inter/), licença SIL Open Font License 1.1.

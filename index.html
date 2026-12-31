@@ -3,41 +3,48 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Fabio Romero · Especialista em Inteligência Artificial</title>
+<title>Fabio Romero · Engenheiro da Computação · Inteligência Artificial</title>
 <meta name="description" content="Me conta o problema. Eu digo se a IA resolve.">
-<meta name="theme-color" content="#0f172a">
+<meta name="theme-color" content="#0b1220">
 <link rel="canonical" href="https://fabiorsjunior.com.br/">
 <link rel="icon" href="icone.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:url" content="https://fabiorsjunior.com.br/">
-<meta property="og:title" content="Fabio Romero · Especialista em Inteligência Artificial">
+<meta property="og:title" content="Fabio Romero · Engenheiro da Computação · Inteligência Artificial">
 <meta property="og:description" content="Me conta o problema. Eu digo se a IA resolve.">
-<meta property="og:image" content="https://fabiorsjunior.com.br/previa.jpg">
+<meta property="og:image" content="https://fabiorsjunior.com.br/previa-site.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
+<header>
+  <b>Fabio Romero</b>
+  <nav aria-label="Links">
+    <a class="so-largo" href="https://fabiorsjunior.github.io/">Projetos</a>
+    <a href="https://www.linkedin.com/in/fabioromerosjunior/">LinkedIn</a>
+    <a href="fabio-romero.vcf" download>Salvar contato</a>
+  </nav>
+</header>
 <main>
-  <section class="abertura">
-    <button id="cartao" type="button" aria-label="Cartão de visitas. Frente: Fabio Romero, Especialista em Inteligência Artificial. Verso: IA que sai do papel e funciona. Aperte para virar.">
-      <canvas id="tela"></canvas>
-      <span class="plano"><b>Fabio Romero</b><i>Especialista em Inteligência Artificial</i></span>
-    </button>
-    <p id="dica">Arraste para girar. Toque para virar.</p>
-    <h1>Me conta o problema. <span>Eu digo se a IA resolve.</span></h1>
-    <nav class="acoes" aria-label="Contatos">
-      <a class="principal largo" href="https://wa.me/message/LGIX5ZOH7CQWJ1">Chamar no WhatsApp</a>
-      <a class="principal" href="https://www.linkedin.com/in/fabioromerosjunior/">LinkedIn</a>
-      <a class="principal" href="mailto:fabioromeroali@gmail.com" title="fabioromeroali@gmail.com">E-mail</a>
-      <span class="quebra"></span>
-      <a href="fabio-romero.vcf" download>Salvar contato</a>
-      <a href="https://fabiorsjunior.github.io/">Ver projetos</a>
-    </nav>
-  </section>
+  <p class="cargo">Engenheiro da Computação · Inteligência Artificial</p>
+  <h1>Me conta o problema. <span>Eu digo se a IA resolve.</span></h1>
+  <p class="apoio">E, se resolver, eu construo: IA que sai do papel e funciona.</p>
+  <div class="acoes">
+    <a class="principal" href="https://wa.me/message/LGIX5ZOH7CQWJ1">Chamar no WhatsApp</a>
+    <a href="https://fabiorsjunior.github.io/">Ver projetos</a>
+    <a href="mailto:fabioromeroali@gmail.com" title="fabioromeroali@gmail.com">E-mail</a>
+  </div>
 </main>
-<script src="cartao.js"></script>
+<div class="onda" aria-hidden="true"><canvas id="onda"></canvas></div>
+<footer>
+  <div><h2>Entender</h2><p>Começo pelo seu problema, não pela tecnologia.</p></div>
+  <div><h2>Testar</h2><p>Provo com os seus dados antes de construir.</p></div>
+  <div><h2>Entregar</h2><p>Coloco para funcionar no seu dia a dia.</p></div>
+</footer>
+<script src="onda.js"></script>
 </body>
 </html>
