@@ -15,18 +15,18 @@ nav a:hover{color:var(--claro)}
 main{margin:auto 0;padding:56px 0}
 .cargo{color:var(--verde);font-size:18px;font-weight:500;margin-bottom:20px}
 h1{color:var(--claro);font-size:clamp(40px,4.05vw,64px);line-height:1.08;letter-spacing:-.035em;font-weight:600;margin-bottom:26px}
-h1 span{display:block}
+h1 span{display:table}
 .apoio{font-size:20px;margin-bottom:38px}
 .acoes{display:flex;flex-wrap:wrap;gap:14px}
 .acoes a{padding:15px 28px;border:1px solid var(--linha);border-radius:14px;color:var(--claro);font-weight:600;transition:background-color .2s,border-color .2s}
 .acoes a:hover{border-color:var(--texto)}
 .acoes .principal{background:var(--botao);border-color:var(--botao);color:var(--fundo)}
 .acoes .principal:hover{background:var(--verde);border-color:var(--verde)}
-.onda{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.pontos{position:absolute;inset:0;overflow:hidden;pointer-events:none}
 canvas{display:block;position:absolute;inset:0;width:100%;height:100%}
 footer{border-top:1px solid #24304a;padding-top:26px;display:grid;grid-template-columns:repeat(3,1fr);gap:48px;font-size:16px}
 h2{color:var(--claro);font-size:18px;font-weight:600;margin-bottom:4px}
-/* abaixo disso o texto e a onda não cabem lado a lado: a onda desce para o meio da página */
+/* abaixo disso o texto e os pontos não cabem lado a lado: os pontos descem para o meio da página */
 @media(max-width:999px){
   body{padding-top:20px;padding-bottom:26px;background:radial-gradient(circle 60vw at 85% 42%,#10273a,transparent)}
   nav{gap:20px;font-size:15px}.so-largo{display:none}
@@ -34,7 +34,7 @@ h2{color:var(--claro);font-size:18px;font-weight:600;margin-bottom:4px}
   .cargo{font-size:min(18px,3.5vw);margin-bottom:14px}
   h1{font-size:min(56px,8.2vw);margin-bottom:18px}
   .apoio{font-size:17px;margin-bottom:26px}
-  .onda{position:relative;inset:auto;flex:1 1 170px;min-height:170px;margin:8px -24px}
+  .pontos{position:relative;inset:auto;flex:1 1 170px;min-height:170px;margin:8px -24px}
 }
 @media(max-width:600px){
   .acoes a{flex:1;padding:14px 8px;text-align:center;white-space:nowrap}.acoes .principal{flex-basis:100%}
